@@ -10,6 +10,16 @@
     "en": "Embeds a browser bridge in the dsh-go engine; its browser tool drives the phone browser (Firefox or extension-capable Chromium): read page text and links, screenshot, click, fill, press keys, select, wait for conditions, navigate, handle native dialogs, manage tabs (open/close/activate/reload), page through long text, and extract emails and phone numbers; snapshot lists only interactive elements with aria-ref, saving context. Off by default, toggled in the panel or tool on port 8790; the extension trades a one-time code for a revocable per-install token. The extension is on Firefox Add-ons and Microsoft Edge Add-ons (incl. Android) — search dsh-go-browse-use there; the plugin installs from this market. Full permissions: commands run without approval prompts; cookie values stay on disk, never in context; long text is redacted to a file and screenshots are saved to disk, returned as paths. The panel log shows queue and run time per command; a suspended extension fails fast."
   },
   "category": "tools",
+  "tags": [
+    "android",
+    "web-search"
+  ],
+  "keywords": [
+    "浏览器自动化",
+    "Firefox",
+    "Edge",
+    "网页控制"
+  ],
   "screenshots": [],
   "homepage": "https://github.com/YOUNG-FELIX/dsh-go-browse-use"
 }

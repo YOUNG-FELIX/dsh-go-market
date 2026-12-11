@@ -10,6 +10,17 @@
     "en": "Standalone WebChat workspace for DeepSeek Harness with Rich streaming, reasoning/search toggles, Agent Side Chat, and optional encrypted Data Sharing."
   },
   "category": "communication",
+  "tags": [
+    "desktop",
+    "remote"
+  ],
+  "keywords": [
+    "ChatDS",
+    "WebChat",
+    "聊天工作区",
+    "旁聊",
+    "加密共享"
+  ],
   "screenshots": [],
   "homepage": "https://github.com/Ritacuk/dsh-webdemo-chatds"
 }
