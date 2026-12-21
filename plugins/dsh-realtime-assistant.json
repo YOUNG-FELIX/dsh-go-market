@@ -1,0 +1,14 @@
+{
+  "name": "dsh-realtime-assistant",
+  "version": "0.2.1",
+  "title": { "zh": "实时语音助手", "en": "Realtime Assistant" },
+  "summary": {
+    "zh": "在 DSH Go 与桌面原会话中使用 MOSS Live 或 OpenAI Realtime 全双工语音通话，支持音色试听，并写入原会话与轨迹。",
+    "en": "Full-duplex MOSS Live and OpenAI Realtime calls in native DSH Go and desktop sessions, with voice previews and native Session and Trajectory transcripts."
+  },
+  "category": "media",
+  "tags": ["voice", "provider", "android", "desktop"],
+  "keywords": ["实时语音", "全双工", "语音通话", "MOSS Live", "OpenAI Realtime", "音色试听", "DSH Go", "桌面端"],
+  "screenshots": [],
+  "homepage": "https://github.com/776138506/dsh-realtime-assistant"
+}

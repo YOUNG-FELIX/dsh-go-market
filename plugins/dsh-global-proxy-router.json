@@ -1,0 +1,16 @@
+{
+  "name": "dsh-global-proxy-router",
+  "version": "1.0.0",
+  "title": {
+    "zh": "全局分流代理",
+    "en": "Global Proxy Router"
+  },
+  "summary": {
+    "zh": "在网络层按域名、IP、网段或正则规则，把出站请求分流到 SOCKS5/HTTP/HTTPS 代理或直连；所有 fetch 请求（模型 API、联网搜索、网页抓取）自动生效，带 dsh-go 原生配置面板。",
+    "en": "Route outbound requests by domain, IP, CIDR, or regex to a SOCKS5/HTTP/HTTPS proxy or direct at the network layer; applies to all fetch requests (model APIs, web search, scraping), with a native dsh-go configuration panel."
+  },
+  "category": "tools",
+  "tags": ["dev", "android"],
+  "keywords": ["分流", "代理", "proxy", "socks5", "网络路由", "network"],
+  "homepage": "https://github.com/AngelCloudflare/dsh-global-proxy-router"
+}

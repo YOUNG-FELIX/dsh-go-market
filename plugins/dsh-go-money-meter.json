@@ -1,6 +1,6 @@
 {
   "name": "dsh-go-money-meter",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "title": {
     "zh": "余额 · 单价",
     "en": "Balance & price"
